@@ -6,4 +6,4 @@ publish = false
 description = "Parses and validates the WGSL shaders in web/js with naga"
 
 [dependencies]
-naga = { version = "30", features = ["wgsl-in"] }
+naga = { version = "31", features = ["wgsl-in"] }
